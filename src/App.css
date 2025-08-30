@@ -1,0 +1,109 @@
+/* Make the whole page centered and with a background color */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e6f0ff; /* Light blue background */
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.app {
+  width: 400px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Heading styles */
+.app h1 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+/* Input and button row */
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 14px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Task list styles */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f8f8;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li button {
+  background: red;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+li button:hover {
+  background: darkred;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f8f8;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #333; /* Ensures text is dark */
+}
+
+li span {
+  flex: 1;
+  color: #333; /* Ensures task text is visible */
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
